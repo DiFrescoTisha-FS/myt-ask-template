@@ -25,7 +25,7 @@ function App() {
           <Routes>
             <Route path="/" element={<HomePage />} />
             {/* TODO(TRAINING): Add more routes as needed */}
-            <Route path="*" element={<NotFoundPage />} />
+            {/* <Route path="*" element={<NotFoundPage />} /> */}
           </Routes>
         </Layout>
       </BrowserRouter>
