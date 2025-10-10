@@ -1,8 +1,8 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { HelmetProvider } from 'react-helmet-async';
-import Layout from '@/components/common/Layout';
-import HomePage from '@/pages/HomePage';
-import NotFoundPage from '@/pages/NotFoundPage';
+import Layout from './components/common/Layout';
+import HomePage from './pages/HomePage';
+// import NotFoundPage from './pages/NotFoundPage';
 
 /**
  * App Component - Root Application Component

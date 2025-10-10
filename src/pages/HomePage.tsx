@@ -1,6 +1,6 @@
 import { Helmet } from 'react-helmet-async';
 import { Button } from '@/components/ui/button';
-import { useAppStore } from '@/store/appStore';
+import { useAppStore } from '../store/appStore';
 import { motion } from 'framer-motion';
 
 /**
