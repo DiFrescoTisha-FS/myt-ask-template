@@ -21,7 +21,7 @@ function App() {
   return (
     <HelmetProvider>
       <BrowserRouter>
-        <Layout>
+        <Layout> 
           <Routes>
             <Route path="/" element={<HomePage />} />
             {/* TODO(TRAINING): Add more routes as needed */}
